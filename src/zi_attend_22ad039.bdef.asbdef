@@ -1,0 +1,28 @@
+unmanaged implementation in class zbp_i_attend_22ad039 unique;
+strict ( 2 );
+
+define behavior for ZI_ATTEND_22AD039 alias Attendance
+lock master
+authorization master ( instance )
+{
+  create;
+  update;
+  delete;
+
+  field ( readonly ) AttendId, CreatedBy, CreatedAt, LastChangedBy, LastChangedAt;
+  field ( mandatory ) StudentId, AttendDate, Status;
+
+  // Tell the framework how Entity fields map to DB Table fields
+  mapping for zatt_22ad039
+  {
+    AttendId = attend_id;
+    StudentId = student_id;
+    StudentName = student_name;
+    AttendDate = attend_date;
+    Status = status;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    LastChangedBy = last_changed_by;
+    LastChangedAt = last_changed_at;
+  }
+}

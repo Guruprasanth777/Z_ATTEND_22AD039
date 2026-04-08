@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Def for Attendance'
+define service ZSD_ATTEND_22AD039 {
+  expose ZC_ATTEND_22AD039 as Attendance;
+}

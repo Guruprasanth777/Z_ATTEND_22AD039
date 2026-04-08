@@ -1,0 +1,48 @@
+@Metadata.layer: #CORE
+@UI: {
+  headerInfo: { typeName: 'Attendance Record', 
+                typeNamePlural: 'Attendance Records', 
+                title: { type: #STANDARD, value: 'StudentName' } } }
+annotate view ZC_ATTEND_22AD039 with
+{
+  @UI.facet: [ { id: 'Attendance', 
+                 purpose: #STANDARD, 
+                 type: #IDENTIFICATION_REFERENCE, 
+                 label: 'Attendance Details', 
+                 position: 10 } ]
+
+  @UI.hidden: true
+  AttendId;
+
+  @EndUserText.label: 'Student ID'
+  @UI: { lineItem: [ { position: 10 } ], 
+         identification: [ { position: 10 } ],
+         selectionField: [ { position: 10 } ] }
+  StudentId;
+
+  @EndUserText.label: 'Student Name'
+  @UI: { lineItem: [ { position: 20 } ], 
+         identification: [ { position: 20 } ],
+         selectionField: [ { position: 20 } ] }
+  StudentName;
+
+  @EndUserText.label: 'Attendance Date'
+  @UI: { lineItem: [ { position: 30 } ], 
+         identification: [ { position: 30 } ],
+         selectionField: [ { position: 30 } ] }
+  AttendDate;
+
+  @EndUserText.label: 'Status (P/A/L)'
+  @UI: { lineItem: [ { position: 40 } ], 
+         identification: [ { position: 40 } ] }
+  Status;
+  
+  @UI.hidden: true
+  CreatedBy;
+  @UI.hidden: true
+  CreatedAt;
+  @UI.hidden: true
+  LastChangedBy;
+  @UI.hidden: true
+  LastChangedAt;
+}
